@@ -1,0 +1,1 @@
+# Analisador-Autom-tico-de-Logs-com-Relat-rio-Word
